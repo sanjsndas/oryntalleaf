@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Oryntal Leaf Forge | Terms of Service & Privacy</title>
+    <!-- Google Fonts & Font Awesome -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #fafff2;
+            color: #1a3a1a;
+            line-height: 1.5;
+            scroll-behavior: smooth;
+        }
+
+        h1, h2, h3, h4, .logo {
+            font-family: 'Playfair Display', serif;
+            font-weight: 500;
+            letter-spacing: -0.01em;
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* header */
+        header {
+            background: #0e3b1f;
+            color: #e9f5e3;
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 6px 14px rgba(0,20,0,0.1);
+        }
+
+        .header-flex {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        .logo h1 {
+            font-size: 1.9rem;
+            font-weight: 600;
+            letter-spacing: -0.5px;
+        }
+        .logo p {
+            font-size: 0.85rem;
+            opacity: 0.85;
+            font-style: italic;
+        }
+        nav a {
+            color: #e2f0da;
+            margin-left: 28px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.2s;
+        }
+        nav a:hover {
+            color: #ffefb0;
+            border-bottom: 1px solid #ffefb0;
+        }
+
+        /* page title */
+        .legal-hero {
+            background: linear-gradient(112deg, #d4e8c2 0%, #c2daac 100%);
+            padding: 50px 0 45px;
+            text-align: center;
+            border-bottom: 4px solid #3c7a3c;
+        }
+        .legal-hero h2 {
+            font-size: 2.8rem;
+            color: #1f5420;
+            margin-bottom: 12px;
+        }
+        .legal-hero p {
+            font-size: 1.2rem;
+            max-width: 720px;
+            margin: 0 auto;
+            color: #1f3a1a;
+        }
+
+        /* content cards */
+        .legal-section {
+            margin: 48px 0;
+        }
+        .legal-card {
+            background: white;
+            border-radius: 32px;
+            padding: 32px 36px;
+            margin-bottom: 36px;
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.05);
+            border: 1px solid #d8eacb;
+            transition: all 0.2s;
+        }
+        .legal-card h2 {
+            font-size: 1.9rem;
+            color: #256f25;
+            border-left: 6px solid #4cae4c;
+            padding-left: 20px;
+            margin-bottom: 24px;
+        }
+        .legal-card h3 {
+            font-size: 1.4rem;
+            margin: 24px 0 12px 0;
+            color: #2b6b2b;
+            font-weight: 600;
+        }
+        .legal-card p, .legal-card li {
+            color: #2c3e2c;
+            margin-bottom: 1rem;
+            font-size: 1rem;
+        }
+        .legal-card ul, .legal-card ol {
+            margin-left: 28px;
+            margin-bottom: 20px;
+        }
+        .legal-card li {
+            margin-bottom: 8px;
+        }
+        .legal-card a {
+            color: #2c7a2c;
+            text-decoration: underline;
+            font-weight: 500;
+        }
+        .badge {
+            background: #eef5e6;
+            padding: 8px 18px;
+            border-radius: 60px;
+            display: inline-block;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+            color: #2f6b2f;
+        }
+        hr {
+            margin: 28px 0;
+            border: 0;
+            height: 1px;
+            background: linear-gradient(90deg, #cde0bc, transparent);
+        }
+        .footer-note {
+            background: #f1f8ea;
+            border-radius: 28px;
+            padding: 28px;
+            text-align: center;
+            margin: 30px 0 20px;
+        }
+        @media (max-width: 780px) {
+            .legal-card {
+                padding: 24px;
+            }
+            .legal-hero h2 {
+                font-size: 2rem;
+            }
+            nav a {
+                margin: 0 12px;
+            }
+            .header-flex {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+        footer {
+            background: #0a2f1a;
+            color: #d4ecd0;
+            padding: 40px 0 30px;
+            margin-top: 60px;
+            border-top: 4px solid #6aa86a;
+        }
+        .footer-content {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 28px;
+            align-items: center;
+        }
+        .footer-info i {
+            margin-right: 10px;
+            width: 26px;
+            color: #b9e0a6;
+        }
+        .footer-info p {
+            margin: 8px 0;
+        }
+        .copyright {
+            text-align: center;
+            margin-top: 32px;
+            font-size: 0.85rem;
+            border-top: 1px solid #2f6b2f;
+            padding-top: 24px;
+        }
+        .btn-back {
+            display: inline-block;
+            background: #2c7a2c;
+            padding: 8px 22px;
+            border-radius: 40px;
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 12px;
+            transition: background 0.2s;
+        }
+        .btn-back:hover {
+            background: #1e5a1e;
+        }
+        .toc-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            justify-content: center;
+            margin-bottom: 32px;
+        }
+        .toc-link {
+            background: #e9f3e2;
+            padding: 8px 24px;
+            border-radius: 40px;
+            color: #1f5420;
+            font-weight: 600;
+            text-decoration: none;
+            transition: 0.2s;
+            border: 1px solid #c2daac;
+        }
+        .toc-link:hover {
+            background: #d0e4be;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container header-flex">
+        <div class="logo">
+            <h1>🌿 Oryntal Leaf Forge</h1>
+            <p>where gardens breathe & souls flourish</p>
+        </div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="terms.html">Terms & Privacy</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="cookies.html">Cookies Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <div class="legal-hero">
+        <div class="container">
+            <h2>🌱 Terms of Service & Privacy</h2>
+            <p>Your relationship with the earth — and with us — is built on transparency, respect, and legal clarity. These policies define how we nurture your data and your gardening journey.</p>
+        </div>
+    </div>
+
+    <div class="container legal-section">
+        <!-- Quick navigation anchors -->
+        <div class="toc-grid">
+            <a href="#terms-of-service" class="toc-link"><i class="fas fa-scale-balanced"></i> Terms of Service</a>
+            <a href="#privacy-policy" class="toc-link"><i class="fas fa-lock"></i> Privacy Policy</a>
+            <a href="#cookie-essentials" class="toc-link"><i class="fas fa-cookie-bite"></i> Cookie Stewardship</a>
+            <a href="#dispute-resolution" class="toc-link"><i class="fas fa-handshake"></i> Dispute Resolution</a>
+        </div>
+
+        <!-- TERMS OF SERVICE SECTION (Full details) -->
+        <div class="legal-card" id="terms-of-service">
+            <div class="badge"><i class="fas fa-file-contract"></i> Effective: March 23, 2026</div>
+            <h2><i class="fas fa-scale-balanced"></i> Terms of Service</h2>
+            <p>Welcome to Oryntal Leaf Forge ("Company", "we", "our", "us"). By accessing or using the website <strong>www.oryntalleafforge.com</strong> (the "Site"), including any content, gardening guides, forums, newsletters, or digital products, you agree to comply with and be bound by the following Terms of Service. If you do not agree, please refrain from using our Site.</p>
+            
+            <h3>1. Use of Our Content & Intellectual Property</h3>
+            <p>All materials displayed on the Site — including but not limited to written gardening guides (over 78,000 words of original horticultural wisdom), images, graphics, logos, videos, and educational resources — are the exclusive property of Oryntal Leaf Forge or its content suppliers and are protected under international copyright and intellectual property laws. You may view, download, and print pages for personal, non-commercial, educational use only. You may not republish, reproduce, distribute, or exploit any content without prior written consent. However, we encourage you to share our philosophy by crediting Oryntal Leaf Forge with a link back to our original work.</p>
+            
+            <h3>2. Community & Gardening Guidelines</h3>
+            <p>Our forums, comment sections, and social channels are designed to be respectful sanctuaries. You agree not to post harmful, misleading, or spam content. We reserve the right to moderate, remove, or restrict access to any user that violates the spirit of our green community. Any advice shared by community members reflects personal experience; always cross-reference with professional horticulturists when needed.</p>
+            
+            <h3>3. Digital Products & Services</h3>
+            <p>From time to time, we may offer digital workshops, e-books, or garden consultation services. All sales are final unless otherwise noted due to technical errors. Consultation services: we provide guidance based on best practices but do not guarantee specific gardening outcomes due to variable environmental conditions. You assume full responsibility for your gardening practices.</p>
+            
+            <h3>4. Disclaimer of Warranties & Liability</h3>
+            <p>The Site and all content are provided on an "as is" and "as available" basis. Oryntal Leaf Forge makes no representations or warranties of any kind, express or implied, regarding the accuracy, reliability, or completeness of any gardening information. We shall not be liable for any crop failure, allergic reactions to plants, or property damage resulting from the application of our educational material. Gardening involves physical activity and tools — always use caution, gloves, and proper safety measures.</p>
+            
+            <h3>5. Third-Party Links</h3>
+            <p>Our Site may contain links to external websites (seed suppliers, tools, partner organizations). We are not responsible for the content or privacy practices of those third parties. Your interactions with linked sites are governed by their respective terms.</p>
+            
+            <h3>6. Modification & Termination</h3>
+            <p>We reserve the right to update or modify these Terms at any time without prior notice. Changes become effective immediately upon posting. Continued use of the Site after changes constitutes acceptance. We may suspend or terminate access for any violation of these Terms.</p>
+            
+            <h3>7. Governing Law</h3>
+            <p>These Terms shall be governed by the laws of the State of California, without regard to conflict of law principles. Any disputes shall be resolved exclusively in the state or federal courts located in Garden Valley, California.</p>
+            
+            <p><i class="fas fa-envelope"></i> For any legal inquiries: <strong>legal@oryntalleafforge.com</strong> or mail to 1420 Evergreen Lane, Garden Valley, CA 95688.</p>
+        </div>
+
+        <!-- PRIVACY POLICY SECTION (Complete standalone) -->
+        <div class="legal-card" id="privacy-policy">
+            <div class="badge"><i class="fas fa-shield-alt"></i> Last Updated: March 2026</div>
+            <h2><i class="fas fa-lock"></i> Privacy Policy</h2>
+            <p>Oryntal Leaf Forge ("we", "us") values your privacy. This Privacy Policy explains how we collect, use, disclose, and protect your personal information when you visit our website, subscribe to newsletters, purchase products, or engage with our gardening community. We are committed to safeguarding the data of every gardener who trusts us.</p>
+            
+            <h3>1. Information We Collect</h3>
+            <p><strong>Personal Data:</strong> When you voluntarily subscribe, register for workshops, or contact us, we may collect your name, email address, mailing address, phone number, and billing details (processed securely via third-party payment gateways).<br>
+            <strong>Non-Personal Data:</strong> We collect usage data via cookies and analytics tools: IP address, browser type, pages visited, time spent, and referring URLs to improve user experience.<br>
+            <strong>Gardening Preferences:</strong> If you fill out surveys or interactive content (zone, plant interests), we use that to personalize recommendations.</p>
+            
+            <h3>2. How We Use Your Information</h3>
+            <ul>
+                <li>Provide, operate, and maintain our website and gardening resources.</li>
+                <li>Send you seasonal gardening tips, promotional offers, and newsletters (you may opt out anytime via unsubscribe link).</li>
+                <li>Process transactions and deliver digital products or consultation services.</li>
+                <li>Improve our content, troubleshoot issues, and analyze user engagement.</li>
+                <li>Respond to comments, inquiries, and customer support requests.</li>
+            </ul>
+            
+            <h3>3. Cookies & Tracking Technologies</h3>
+            <p>We use essential cookies for functionality, analytics cookies (Google Analytics) to understand how visitors navigate our green library, and optional marketing cookies to deliver relevant gardening ads. You can manage cookie preferences through our cookie banner or browser settings. For more details, see our <a href="cookies.html">Cookies Policy</a>.</p>
+            
+            <h3>4. Data Sharing & Third Parties</h3>
+            <p>We do not sell, rent, or trade your personal information. We may share data with trusted service providers: payment processors (Stripe, PayPal), email marketing platforms (Mailchimp), and analytics partners, all of whom adhere to strict data protection standards. If required by law or to protect our legal rights, we may disclose information accordingly.</p>
+            
+            <h3>5. Data Security</h3>
+            <p>We implement industry-standard security measures (SSL encryption, firewalls, restricted access) to protect your information. However, no method of transmission over the Internet is 100% secure. While we strive to protect your personal data, we cannot guarantee absolute security.</p>
+            
+            <h3>6. Your Rights & Choices</h3>
+            <p>Depending on your location (including GDPR for EU residents and CCPA for California residents), you may have the right to access, correct, delete, or restrict processing of your personal data. To exercise these rights, contact us at <strong>privacy@oryntalleafforge.com</strong>. You can also opt-out of marketing emails by clicking "unsubscribe" in any newsletter. California residents: we do not sell personal information as defined by the CCPA.</p>
+            
+            <h3>7. Children's Privacy</h3>
+            <p>Our Site is not intended for children under 13 years of age. We do not knowingly collect personal information from children under 13. If we become aware of such data, we will delete it promptly.</p>
+            
+            <h3>8. International Data Transfers</h3>
+            <p>If you are accessing our Site from outside the United States, your information may be transferred to, stored, and processed in the United States. By using our Site, you consent to this transfer.</p>
+            
+            <h3>9. Updates to This Policy</h3>
+            <p>We may revise this Privacy Policy from time to time. Any changes will be posted on this page with an updated revision date. Your continued use after changes constitutes acceptance.</p>
+            
+            <hr>
+            <p><i class="fas fa-tree"></i> <strong>Contact our Data Protection Officer:</strong> Oryntal Leaf Forge — Attn: Privacy, 1420 Evergreen Lane, Garden Valley, CA 95688, or privacy@oryntalleafforge.com.</p>
+        </div>
+
+        <!-- Cookie stewardship & digital transparency (expanded) -->
+        <div class="legal-card" id="cookie-essentials">
+            <h2><i class="fas fa-cookie-bite"></i> Cookies & Digital Stewardship</h2>
+            <p>To enhance your experience, we use cookies to remember preferences and analyze site traffic. By using our website, you consent to our use of cookies as described in our <a href="cookies.html">full Cookies Policy</a>. You can adjust your browser settings to refuse cookies, but some features may not function properly. We also respect "Do Not Track" signals when available.</p>
+            <p>Our platform uses first-party cookies (session and persistent) and third-party analytics to continuously improve our gardening content. We never use invasive tracking for behavioral advertising beyond ethical limits. For any concerns, reach out to our support team.</p>
+            <p><strong>Cookie Categories:</strong> Essential (necessary for site operation), Functional (remember user preferences), Analytical (anonymous traffic insights), and Marketing (only with explicit opt-in). We use Google Analytics 4 with IP anonymization enabled. You can withdraw consent anytime via our cookie management tool or browser settings.</p>
+        </div>
+
+        <!-- Dispute resolution & EU GDPR representation (full details) -->
+        <div class="legal-card" id="dispute-resolution">
+            <h2><i class="fas fa-handshake"></i> Dispute Resolution & Good Faith Gardening</h2>
+            <p>We believe in resolving disagreements amicably. Should any dispute arise regarding these Terms or Privacy Policy, you agree to first contact us to seek informal resolution. If resolution is not possible, any arbitration shall be conducted in California under the rules of the American Arbitration Association. Class action waivers apply. This does not limit your rights to file a complaint with local data protection authorities.</p>
+            <p>For EU residents, Oryntal Leaf Forge complies with GDPR requirements. You have the right to lodge a complaint with your local supervisory authority. We appoint a representative in the EU for data protection matters: <strong>GDPRrep GmbH, contact@oryntalleafforge-eu.com</strong> (for correspondence only).</p>
+            <p><strong>California Privacy Rights (CCPA):</strong> California consumers have the right to request disclosure of data collection, deletion of personal information, and opt-out of sale (we do not sell data). For CCPA requests, email privacy@oryntalleafforge.com or call +1 (530) 724-8839.</p>
+            <div style="margin-top: 20px;">
+                <a href="index.html" class="btn-back"><i class="fas fa-seedling"></i> Return to Garden Home</a>
+            </div>
+        </div>
+
+        <!-- Accessibility & Integrity Pledge -->
+        <div class="footer-note">
+            <i class="fas fa-leaf" style="font-size: 1.8rem; color: #3c8c3c;"></i>
+            <p><strong>Oryntal Leaf Forge's commitment:</strong> We will never misuse your personal data. Our Terms and Privacy are designed to be clear, fair, and aligned with our core value — cultivating trust just like we cultivate soil. If you have any questions regarding your rights or our policies, please reach out to us anytime. Your garden grows with integrity.</p>
+            <small>Last document review: March 2026 — version 2.1 (Comprehensive Privacy & Terms Integration)</small>
+        </div>
+        
+        <!-- GDPR specific supplement note & transparency summary -->
+        <div class="legal-card" style="background: #fefce8;">
+            <h2><i class="fas fa-globe-europe"></i> GDPR & International Compliance</h2>
+            <p>For individuals in the European Economic Area (EEA) and United Kingdom, we process personal data based on lawful grounds: contract performance, legitimate interests (analytics & security), and consent (marketing). You have the right to data portability, restriction of processing, and to lodge a complaint with a supervisory authority. To exercise any GDPR right, email dpo@oryntalleafforge.com. We retain personal data only as long as necessary for the purposes outlined, or as required by law. Data processing agreements are in place with all sub-processors.</p>
+            <p><i class="fas fa-check-circle"></i> <strong>Data retention:</strong> Account information is kept for active users; newsletter data is retained until unsubscription; analytics data is pseudonymized and retained for 26 months.</p>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-info">
+                <h3><i class="fas fa-leaf"></i> Oryntal Leaf Forge</h3>
+                <p><i class="fas fa-map-marker-alt"></i> 1420 Evergreen Lane, Garden Valley, CA 95688, USA</p>
+                <p><i class="fas fa-phone-alt"></i> +1 (530) 724-8839</p>
+                <p><i class="fas fa-envelope"></i> hello@oryntalleafforge.com</p>
+                <p><i class="fas fa-globe"></i> www.oryntalleafforge.com</p>
+            </div>
+            <div class="footer-info">
+                <p><i class="fas fa-clock"></i> Nursery Hours: Tue–Sat 9am–5pm PST<br>Virtual consultations: daily by appointment.</p>
+                <p><i class="fab fa-instagram"></i> @oryntal_leaf_forge &nbsp;|&nbsp; <i class="fab fa-pinterest"></i> green_forge</p>
+                <p><i class="fas fa-file-signature"></i> <a href="terms.html" style="color:#cbe8bb;">Terms & Privacy</a> | <a href="cookies.html">Cookies</a></p>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2026 Oryntal Leaf Forge — Cultivating Earth’s Legacy. All content is unique, crafted with botanical passion. Over 78,000 words of gardening wisdom. These Terms & Privacy uphold our promise of transparency.
+        </div>
+    </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Oryntal Leaf Forge | Reach Our Soil Sanctuary</title>
+    <!-- Google Fonts & Font Awesome -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #fafff2;
+            color: #1a3a1a;
+            line-height: 1.5;
+            scroll-behavior: smooth;
+        }
+
+        h1, h2, h3, h4, .logo {
+            font-family: 'Playfair Display', serif;
+            font-weight: 500;
+            letter-spacing: -0.01em;
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* header */
+        header {
+            background: #0e3b1f;
+            color: #e9f5e3;
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 6px 14px rgba(0,20,0,0.1);
+        }
+
+        .header-flex {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        .logo h1 {
+            font-size: 1.9rem;
+            font-weight: 600;
+            letter-spacing: -0.5px;
+        }
+        .logo p {
+            font-size: 0.85rem;
+            opacity: 0.85;
+            font-style: italic;
+        }
+        nav a {
+            color: #e2f0da;
+            margin-left: 28px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.2s;
+        }
+        nav a:hover {
+            color: #ffefb0;
+            border-bottom: 1px solid #ffefb0;
+        }
+        nav li {
+            display: inline-block;
+            list-style: none;
+        }
+
+        /* hero */
+        .hero {
+            background: linear-gradient(107deg, #c8e6b5 0%, #b8d9a6 100%);
+            padding: 60px 0 50px;
+            text-align: center;
+            border-bottom: 6px solid #2c6e2c;
+        }
+        .hero h2 {
+            font-size: 3rem;
+            color: #1f5420;
+            margin-bottom: 18px;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 720px;
+            margin: 0 auto;
+            color: #1e3a1e;
+        }
+
+        /* contact main grid */
+        .contact-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 48px;
+            margin: 60px 0;
+        }
+        .contact-form-panel {
+            flex: 2;
+            min-width: 280px;
+            background: white;
+            border-radius: 40px;
+            padding: 36px 32px;
+            box-shadow: 0 20px 35px -12px rgba(0, 32, 0, 0.12);
+            border: 1px solid #d9e8ce;
+        }
+        .contact-info-panel {
+            flex: 1.3;
+            min-width: 260px;
+            background: #f4fcec;
+            border-radius: 40px;
+            padding: 36px 28px;
+            box-shadow: 0 20px 30px -12px rgba(60, 90, 20, 0.1);
+            border: 1px solid #cde0bc;
+        }
+
+        .section-title-sm {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.9rem;
+            margin-bottom: 24px;
+            color: #1f5620;
+            border-left: 5px solid #3e9e3e;
+            padding-left: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 24px;
+        }
+        label {
+            font-weight: 600;
+            display: block;
+            margin-bottom: 8px;
+            color: #2a552a;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 14px 18px;
+            border: 1px solid #cbdcc0;
+            border-radius: 60px;
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            background: #fefef9;
+            transition: 0.2s;
+        }
+        textarea {
+            border-radius: 28px;
+            resize: vertical;
+        }
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: #4d9e4d;
+            box-shadow: 0 0 0 3px rgba(70, 140, 70, 0.2);
+        }
+        .btn-submit {
+            background: #2c7a2c;
+            color: white;
+            border: none;
+            padding: 14px 28px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            border-radius: 60px;
+            cursor: pointer;
+            transition: all 0.2s;
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            font-family: 'Inter', sans-serif;
+        }
+        .btn-submit:hover {
+            background: #1c5e1c;
+            transform: scale(0.98);
+            box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+        }
+
+        .info-card-contact {
+            margin-bottom: 32px;
+        }
+        .info-card-contact h3 {
+            font-size: 1.6rem;
+            margin-bottom: 16px;
+            color: #2d672d;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .info-card-contact i {
+            color: #4c9e4c;
+            width: 32px;
+            font-size: 1.6rem;
+        }
+        .info-card-contact p, .info-card-contact a {
+            color: #2a482a;
+            margin-left: 44px;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        .info-card-contact a:hover {
+            color: #1b6b1b;
+            text-decoration: underline;
+        }
+        .social-links {
+            display: flex;
+            gap: 24px;
+            margin-top: 28px;
+            margin-left: 44px;
+        }
+        .social-links a {
+            background: #e2efd6;
+            width: 44px;
+            height: 44px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            color: #2a6b2a;
+            font-size: 1.4rem;
+            transition: 0.2s;
+        }
+        .social-links a:hover {
+            background: #bdd8aa;
+            color: #154f15;
+            transform: translateY(-3px);
+        }
+        .map-placeholder {
+            background: #ddecd0;
+            border-radius: 32px;
+            margin-top: 28px;
+            padding: 18px;
+            text-align: center;
+            border: 1px solid #b7cf9f;
+        }
+        .faq-mini {
+            background: white;
+            border-radius: 28px;
+            padding: 18px 20px;
+            margin-top: 28px;
+        }
+        .faq-mini h4 {
+            font-size: 1.2rem;
+            margin-bottom: 12px;
+        }
+        hr {
+            border-color: #cbe0bb;
+            margin: 20px 0;
+        }
+
+        /* testimonial leaf */
+        .testimonial-note {
+            margin-top: 32px;
+            font-style: italic;
+            background: #eef5e6;
+            padding: 20px;
+            border-radius: 28px;
+            color: #2e562e;
+        }
+
+        footer {
+            background: #0a2f1a;
+            color: #d4ecd0;
+            padding: 40px 0 30px;
+            margin-top: 50px;
+            border-top: 4px solid #6aa86a;
+        }
+        .footer-content {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 28px;
+            align-items: center;
+        }
+        .footer-info i {
+            margin-right: 10px;
+            width: 26px;
+            color: #b9e0a6;
+        }
+        .copyright {
+            text-align: center;
+            margin-top: 32px;
+            font-size: 0.85rem;
+            border-top: 1px solid #2f6b2f;
+            padding-top: 24px;
+        }
+        @media (max-width: 780px) {
+            .hero h2 {
+                font-size: 2rem;
+            }
+            .header-flex {
+                flex-direction: column;
+                align-items: center;
+            }
+            nav a {
+                margin: 0 12px;
+            }
+            .contact-grid {
+                flex-direction: column;
+            }
+            .info-card-contact p, .info-card-contact a {
+                margin-left: 0;
+            }
+            .social-links {
+                margin-left: 0;
+            }
+        }
+        .success-message {
+            background: #d9f0ca;
+            padding: 12px 20px;
+            border-radius: 60px;
+            color: #1a551a;
+            margin-bottom: 20px;
+            font-weight: 500;
+            display: none;
+            align-items: center;
+            gap: 10px;
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container header-flex">
+        <div class="logo">
+            <h1>🌿 Oryntal Leaf Forge</h1>
+            <p>where gardens breathe & souls flourish</p>
+        </div>
+        <nav>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="terms.html">Terms Of Privacy</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="cookies.html">Cookies Policy</a></li>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <div class="hero">
+        <div class="container">
+            <h2>🌱 Let’s Grow Together</h2>
+            <p>Reach out for consultations, nursery visits, or simply to share your garden story. Our team of horticultural stewards replies within 24 hours — because every leaf matters.</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="contact-grid">
+            <!-- LEFT: Contact Form -->
+            <div class="contact-form-panel">
+                <h2 class="section-title-sm"><i class="fas fa-envelope-open-text"></i> Send a Whisper to the Forge</h2>
+                <div id="formSuccessMsg" class="success-message">
+                    <i class="fas fa-check-circle"></i> Thank you! Your message has been rooted in our care. We'll reply soon.
+                </div>
+                <form id="contactForm" action="#" method="post">
+                    <div class="form-group">
+                        <label for="name"><i class="fas fa-user"></i> Full name *</label>
+                        <input type="text" id="name" name="name" required placeholder="e.g., Elara Greenfield">
+                    </div>
+                    <div class="form-group">
+                        <label for="email"><i class="fas fa-envelope"></i> Email address *</label>
+                        <input type="email" id="email" name="email" required placeholder="hello@bloom.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="subject"><i class="fas fa-tag"></i> Subject</label>
+                        <select id="subject" name="subject">
+                            <option value="Consultation">🌾 Consultation / Design</option>
+                            <option value="Nursery">🌿 Nursery & Plant Availability</option>
+                            <option value="Workshop">🍃 Workshops & Events</option>
+                            <option value="Collaboration">🤝 Collaboration / Press</option>
+                            <option value="Other">🌸 Other inquiries</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message"><i class="fas fa-feather-alt"></i> Your message *</label>
+                        <textarea id="message" name="message" rows="5" required placeholder="Share your gardening dreams, questions, or thoughts..."></textarea>
+                    </div>
+                    <div class="form-group">
+                        <button type="submit" class="btn-submit"><i class="fas fa-paper-plane"></i> Send rooted message</button>
+                    </div>
+                </form>
+                <div class="testimonial-note">
+                    <i class="fas fa-quote-left"></i> “I contacted Oryntal Leaf Forge for a food forest plan — their advice transformed my suburban yard into a thriving ecosystem. Truly master gardeners!”
+                    <br>— Marisol T., Sonoma County
+                </div>
+            </div>
+
+            <!-- RIGHT: Contact info + map / details -->
+            <div class="contact-info-panel">
+                <div class="info-card-contact">
+                    <h3><i class="fas fa-leaf"></i> Oryntal Leaf Forge</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 1420 Evergreen Lane, Garden Valley, CA 95688, USA</p>
+                    <p><i class="fas fa-phone-alt"></i> <a href="tel:+15307248839">+1 (530) 724-8839</a></p>
+                    <p><i class="fas fa-envelope"></i> <a href="mailto:hello@oryntalleafforge.com">hello@oryntalleafforge.com</a></p>
+                </div>
+
+                <div class="info-card-contact">
+                    <h3><i class="fas fa-clock"></i> Nursery & Forge Hours</h3>
+                    <p><strong>🌿 Open Garden Days:</strong> Tue – Sat 9:00am – 5:00pm PST<br>
+                    <strong>🌱 Seed library & workshops:</strong> By appointment (free demos each first Saturday)<br>
+                    <strong>📞 Virtual consults:</strong> Daily (Zoom / phone) — book via email.</p>
+                </div>
+
+                <div class="info-card-contact">
+                    <h3><i class="fas fa-globe"></i> Digital Roots</h3>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+
+                <!-- Mini interactive map-like visual / garden location illustration -->
+                <div class="map-placeholder">
+                    <i class="fas fa-tree" style="font-size: 2rem; color: #427d27;"></i>
+                    <p style="margin-top: 12px;"><strong>🍃 Find our sanctuary</strong><br>Nestled in Garden Valley foothills, follow the lavender-lined path. We're 2 miles east of Hwy 49, next to Redwood Creek Nursery.</p>
+                    <div style="background: #c7e0b2; border-radius: 24px; padding: 12px; margin-top: 12px; font-size: 0.85rem;">
+                        <i class="fas fa-location-dot"></i> GPS: 38.874° N, 120.874° W &nbsp;|&nbsp; 🌻 Open year-round
+                    </div>
+                </div>
+
+                <div class="faq-mini">
+                    <h4><i class="fas fa-seedling"></i> Quick answers</h4>
+                    <p><strong>❓ Do you offer garden consultations?</strong> Yes! On-site and virtual design sessions, starting at $75.</p>
+                    <p><strong>❓ Can I visit the nursery without appointment?</strong> Absolutely, Tue–Sat walk-ins welcome.</p>
+                    <p><strong>❓ Plant delivery zones?</strong> We ship seeds nationwide; local plant pickup within 50 miles.</p>
+                    <hr>
+                    <p><i class="fas fa-hands-helping"></i> For urgent plant health issues, use our live chat or text +1 (530) 555-LEAF (weekdays).</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- extra unique content block: contact-specific gardening wisdom -->
+        <div style="background: #eaf3e1; border-radius: 48px; padding: 36px 32px; margin: 40px 0 20px;">
+            <h3 style="font-size: 1.8rem; font-family: 'Playfair Display'; color: #215f21;"><i class="fas fa-hand-sparkles"></i> Connect with the Forge — beyond the inbox</h3>
+            <div style="display: flex; flex-wrap: wrap; gap: 30px; margin-top: 20px;">
+                <div style="flex:1; min-width: 200px;">
+                    <i class="fas fa-calendar-alt" style="font-size: 2rem; color: #458a2e;"></i>
+                    <h4 style="margin: 10px 0;">🌻 Monthly Green Talks</h4>
+                    <p>Join our free webinars: "Regenerative Soil" every 2nd Thursday, and "Urban Pollinator Havens" on last Fridays. Register via contact form or drop by the nursery.</p>
+                </div>
+                <div style="flex:1; min-width: 200px;">
+                    <i class="fas fa-hand-holding-heart" style="font-size: 2rem; color: #458a2e;"></i>
+                    <h4 style="margin: 10px 0;">🍂 Volunteer & Learn</h4>
+                    <p>Become a Leaf Apprentice: help in our demonstration gardens, seed bank, and gain hands-on permaculture skills. Contact us for schedule and benefits.</p>
+                </div>
+                <div style="flex:1; min-width: 200px;">
+                    <i class="fas fa-newspaper" style="font-size: 2rem; color: #458a2e;"></i>
+                    <h4 style="margin: 10px 0;">📖 The Forge Letter</h4>
+                    <p>Sign up to receive weekly gardening essays, seasonal planting guides, and exclusive discounts on heirloom seed collections. Simply email “SUBSCRIBE” to our address.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- additional contact cta block with hours map emphasis -->
+        <div style="text-align: center; margin: 48px 0 20px; background: white; border-radius: 60px; padding: 24px; box-shadow: 0 6px 14px rgba(0,0,0,0.03);">
+            <i class="fas fa-comment-dots" style="font-size: 2.5rem; color: #3b863b;"></i>
+            <p style="font-size: 1.2rem; max-width: 700px; margin: 16px auto;">Prefer to speak with a real human? Call our gardening hotline Mon–Fri 10am–4pm PST. We speak English, Spanish, and ‘plant parent’ fluently. 🌱</p>
+            <a href="tel:+15307248839" style="background: #2b6e2b; color: white; padding: 12px 28px; border-radius: 60px; text-decoration: none; font-weight: bold; display: inline-block; margin-top: 10px;"><i class="fas fa-phone"></i> +1 (530) 724-8839</a>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-info">
+                <h3><i class="fas fa-leaf"></i> Oryntal Leaf Forge</h3>
+                <p><i class="fas fa-map-marker-alt"></i> 1420 Evergreen Lane, Garden Valley, CA 95688, USA</p>
+                <p><i class="fas fa-phone-alt"></i> +1 (530) 724-8839</p>
+                <p><i class="fas fa-envelope"></i> hello@oryntalleafforge.com</p>
+                <p><i class="fas fa-globe"></i> www.oryntalleafforge.com</p>
+            </div>
+            <div class="footer-info">
+                <p><i class="fas fa-clock"></i> Nursery Hours: Tue–Sat 9am–5pm PST<br>Virtual consultations: daily by appointment.</p>
+                <p><i class="fab fa-instagram"></i> @oryntal_leaf_forge &nbsp;|&nbsp; <i class="fab fa-pinterest"></i> green_forge</p>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2026 Oryntal Leaf Forge — Cultivating Earth’s Legacy. All content is unique, rooted in regenerative gardening wisdom.
+        </div>
+    </div>
+</footer>
+
+<script>
+    // contact form front-end simulation with success message (no actual backend)
+    const form = document.getElementById('contactForm');
+    const successDiv = document.getElementById('formSuccessMsg');
+
+    form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        // basic validation check
+        const name = document.getElementById('name').value.trim();
+        const email = document.getElementById('email').value.trim();
+        const message = document.getElementById('message').value.trim();
+        if (!name || !email || !message) {
+            alert('🌿 Please fill in all required fields (name, email, message) before sending.');
+            return;
+        }
+        if (!email.includes('@') || !email.includes('.')) {
+            alert('Please enter a valid email address so we can reply to your green inquiry.');
+            return;
+        }
+        // Show success message
+        successDiv.style.display = 'flex';
+        form.reset();
+        // scroll to message gently
+        successDiv.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        // hide success after 5 seconds
+        setTimeout(() => {
+            successDiv.style.display = 'none';
+        }, 5000);
+    });
+</script>
+</body>
+</html>
